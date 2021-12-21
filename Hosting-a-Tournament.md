@@ -62,9 +62,22 @@ For higher-number teams, you may want to consider alternative set-ups.
 
 ## Round-Robin Pools
 
-If you want to run an elimination tournament (1 loss, or 2 losses and a team is eliminated) you will need to run code / collision manually. You'll want to set up a tournament bracket (on a whiteboard, for example) to track match-ups, and then select the 2 teams that go head-to-head to determine who advances and who is eliminated.
+If you have a larger number of participants, you can may want to consider breaking teams up into sub-groups or pools. For example, forming pools of 3-4 gets you:
+
+<table>
+<tr><td># Competitors</td><td># of Pools</td><td>Apx. Duration</td></tr>
+<tr><td>10</td><td>4</td><td>25mins</td></tr>
+<tr><td>11</td><td>4</td><td>25mins</td></tr>
+<tr><td>12</td><td>4</td><td>30mins</td></tr>
+<tr><td>13</td><td>5</td><td>35mins</td></tr>
+<tr><td>14</td><td>5</td><td>35mins</td></tr>
+<tr><td>15</td><td>5</td><td>40mins</td></tr>
+</table>
+
+While code / collision won't do this for you out of the box _(yet!)_ you can easily manage this by pre-defining your groups and loading/running them accordingly.
 
 ## Single or Double-Elimination
 
 If you want to run an elimination tournament (1 loss, or 2 losses and a team is eliminated) you will need to run code / collision manually. You'll want to set up a tournament bracket (on a whiteboard, for example) to track match-ups, and then select the 2 teams that go head-to-head to determine who advances and who is eliminated.
 
+While code / collision won't do this for you out of the box _(yet!)_ you can easily manage this by pre-defining your groups and loading/running them accordingly.
