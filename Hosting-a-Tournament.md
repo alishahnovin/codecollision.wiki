@@ -40,6 +40,21 @@ You may want to run the tournament differently depending on the number of teams.
 The problem with a round-robin, however, is the number of matches involved. A round-robin with N participants will have has N x (N-1)/2 matches. To give a rough idea of the length of round-robin tournaments, refer to the table below:
 
 <table>
-<tr><td># Competitors</td><td># of Matches</td><td>Apx. Time Necessary</td></tr>
+<tr><td># Competitors</td><td># of Matches</td><td>Apx. Duration</td></tr>
+<tr><td>2</td><td>1</td><td>2mins</td></tr>
+<tr><td>3</td><td>3</td><td>5mins</td></tr>
+<tr><td>4</td><td>6</td><td>10mins</td></tr>
+<tr><td>5</td><td>10</td><td>15mins</td></tr>
+<tr><td>6</td><td>15</td><td>30mins</td></tr>
+<tr><td>7</td><td>21</td><td>45mins</td></tr>
+<tr><td>8</td><td>28</td><td>45mins</td></tr>
+<tr><td>9</td><td>36</td><td>1hr</td></tr>
+<tr><td>10</td><td>45</td><td>1.5hrs</td></tr>
+<tr><td>11</td><td>55</td><td>1.5hrs</td></tr>
+<tr><td>12</td><td>66</td><td>2hrs</td></tr>
+<tr><td>13</td><td>78</td><td>2hrs</td></tr>
+<tr><td>14</td><td>91</td><td>2.5hrs</td></tr>
+<tr><td>15</td><td>105</td><td>3hrs</td></tr>
 </table>
-. 15 games can take almost 25 minutes. 
+
+For higher-number teams, you may want to consider alternative set-ups.
