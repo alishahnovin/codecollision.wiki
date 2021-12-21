@@ -1,3 +1,3 @@
-#Tips on Running a Successful code / collision Tournament
+# Running a Tournament
 
-Coming soon
+Coming soon!
