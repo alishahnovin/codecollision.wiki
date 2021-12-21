@@ -35,6 +35,7 @@ Establish your 'house rules' before hand. Some good basic are:
 
 # Round Robin or Brackets?
 
+## Round Robin
 You may want to run the tournament differently depending on the number of teams. **code / collision runs games in a round-robin format**. This means teams will face every other team. The winner is determined by most games won.
 
 The problem with a round-robin, however, is the number of matches involved. A round-robin with N participants will have has N x (N-1)/2 matches. To give a rough idea of the length of round-robin tournaments, refer to the table below:
@@ -58,3 +59,12 @@ The problem with a round-robin, however, is the number of matches involved. A ro
 </table>
 
 For higher-number teams, you may want to consider alternative set-ups.
+
+## Round-Robin Pools
+
+If you want to run an elimination tournament (1 loss, or 2 losses and a team is eliminated) you will need to run code / collision manually. You'll want to set up a tournament bracket (on a whiteboard, for example) to track match-ups, and then select the 2 teams that go head-to-head to determine who advances and who is eliminated.
+
+## Single or Double-Elimination
+
+If you want to run an elimination tournament (1 loss, or 2 losses and a team is eliminated) you will need to run code / collision manually. You'll want to set up a tournament bracket (on a whiteboard, for example) to track match-ups, and then select the 2 teams that go head-to-head to determine who advances and who is eliminated.
+
