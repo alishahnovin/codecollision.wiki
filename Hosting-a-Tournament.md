@@ -34,3 +34,12 @@ Establish your 'house rules' before hand. Some good basic are:
 * Must include some Math.random() for variability
 
 # Round Robin or Brackets?
+
+You may want to run the tournament differently depending on the number of teams. **code / collision runs games in a round-robin format**. This means teams will face every other team. The winner is determined by most games won.
+
+The problem with a round-robin, however, is the number of matches involved. A round-robin with N participants will have has N x (N-1)/2 matches. To give a rough idea of the length of round-robin tournaments, refer to the table below:
+
+<table>
+<tr><td># Competitors</td><td># of Matches</td><td>Apx. Time Necessary</td></tr>
+</table>
+. 15 games can take almost 25 minutes. 
