@@ -1,5 +1,18 @@
 Below is a list of the code / collision games, and the general idea behind how they work (strategies are not described below, only considerations)
 
+# General structure
+
+The engine is designed to be symmetric, so you only need to write your strategy one way. Competitors won't know if they're going to be on the blue or red side, so angles are relative to their perspective: 0degrees is directly "in-front" and 180degrees is directly "behind." Additionally, since the games are symmetric along the x-axis, angles are expressed as +/- along the axis to simplify calculations.
+
+<p align="center"> <img src="https://www.codecollision.dev/git-explanation.png" alt="code / collision explanation" /> </p>
+
+For example: To check if a ball is "in-front" of you, within a certain range, you can write:
+
+`if (Math.abs(ball.angle)<45) { ... }`
+
+Which is simpler than:
+`if ((ball.angle>=0 && ball.angle<45) || (ball.angle>315 && ball.angle<=360)) { ... }`
+
 # Soccer
  
 Soccer is a 90-second simultaneous game: the game executes all strategies at once, for every player on the field. Once all strategies return their angle and power, the game runs until every object comes to a stop. The game executes each strategy once more. 
